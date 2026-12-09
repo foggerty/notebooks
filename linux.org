@@ -14,8 +14,6 @@ Mental note to self: group, by default is set to the goup of the person who crea
 If using letters in =chmod=, it's /u, g, o, a/ for user, group, other, all.
 
 ** UMASK
-My dyscalculia hates this.....
-
 
 ** setuid & setgid &
 This allow anyone with execute access to the file, to run it with the same permissions as the file's owner or group.  Use =chmod u+s <name>= and =chmod g+s <name>=.  Note that using setgid on a directory means that any files created in that directory inherit from the goup of that directory.
@@ -25,7 +23,7 @@ Note that in the following:
 ❯ ls -l /usr/bin/sudo
 -rwsr-xr-x 1 root root 276K Oct 22 09:58 /usr/bin/sudo
 #+end_src
-the =s= is lowercase, meaning that the execute bit is also set.  It would be uppercase if it wasn't.
+the =s= is lowercase, meaning that the execute bit is also set.
 
 ** Sticky bit (applies to directories)
 When set, only the owner (user) can delete or rename files in the directory.  Set with =chmod +t <dir_name>=.  It's indicated with a =t= in place of the =x=:
